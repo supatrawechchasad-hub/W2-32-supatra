@@ -5,25 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-    
+
     <?php
-        $student_name = $_POST["student_name"];
-        $num1 = $_POST["num1"];
-        $num2 = $_POST["num2"];
+        $number0 = $_POST["number0"] ."<br>";
+        
+        echo "จำนวนเซนติเมตรที่กรอก : " . $number0 . "<br>";
+        echo "แปลงเซนติเมตรเป็นนิ้วเท่ากับ ";
+        $total = $number0  /  2.54 ;
 
-        echo "ชื่อนักศึกษา : " . $student_name . "<br>";
-        echo "คะแนนช่อง 1 : " . $num1 . "<br>";
-        echo "คะแนนช่อง 2 : " . $num2 . "<br>";
-
-        $total = $num1 + $num2;
-
-        echo "คะแนนรวม : " . $total . "<br>"
+        echo $total . " นิ้ว". "<br>" . "<br>"
     ?>
 
-    <a href="index.php">กลับหน้าแรก</a>
-    
+    <a href="index.php">กลับหน้ากรอกเซนติเมตร</a>
 
 </body>
 </html>
